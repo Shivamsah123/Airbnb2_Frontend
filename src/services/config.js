@@ -1,3 +1,3 @@
 export const config = {
-  server: 'http://localhost:4000',
+  server: import.meta.env.VITE_API_URL,
 }
